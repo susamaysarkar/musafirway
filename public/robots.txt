@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+
+# Update <your-domain> to your live Hostinger domain after deployment
+Sitemap: https://yourdomain.com/sitemap.xml

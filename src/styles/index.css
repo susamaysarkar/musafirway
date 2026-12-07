@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: #F8F6F1;
+    color: #1B1E1D;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  body {
+    overflow-x: hidden;
+    min-height: 100vh;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    letter-spacing: -0.015em;
+  }
+
+  :focus-visible {
+    outline: 2px solid #162A22;
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .container-editorial {
+    @apply mx-auto w-full max-w-8xl px-4 sm:px-6 lg:px-10;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-sm bg-forest px-6 py-3.5 text-sm font-medium tracking-wide text-ivory transition-all duration-200 hover:bg-forest-muted active:scale-[0.99] disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-sm border border-forest/25 bg-ivory-paper px-6 py-3.5 text-sm font-medium tracking-wide text-forest transition-all duration-200 hover:border-forest hover:bg-ivory-stone active:scale-[0.99];
+  }
+
+  .btn-light {
+    @apply inline-flex items-center justify-center gap-2 rounded-sm border border-ivory/40 bg-ivory/10 px-6 py-3.5 text-sm font-medium tracking-wide text-ivory backdrop-blur-[2px] transition-all duration-200 hover:border-ivory hover:bg-ivory hover:text-forest;
+  }
+
+  .input-editorial {
+    @apply w-full rounded-sm border border-ivory-border bg-ivory-paper px-4 py-3 text-sm text-charcoal placeholder:text-charcoal-subtle transition-colors focus:border-forest focus:outline-none focus:ring-1 focus:ring-forest;
+  }
+
+  .eyebrow {
+    @apply inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.2em] text-clay;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
